@@ -34,7 +34,7 @@
       "title": "Dynamic JavaScript execution",
       "description": "Dynamic JavaScript execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/ai/dist/mcp-server.js:6",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/ai/dist/mcp-server.js:6",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -48,7 +48,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/ai/dist/mcp-server.js:6",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/ai/dist/mcp-server.js:6",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -62,7 +62,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/ai/dist/mcp-server.js:9",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/ai/dist/mcp-server.js:9",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -76,11 +76,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/ai/dist/mcp-server.js:108",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/ai/dist/mcp-server.js:47",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 108,
+        "line": 47,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -90,7 +90,35 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-2U5JMOPN.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/ai/dist/mcp-server.js:129",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 129,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/ai/dist/mcp-server.js:134",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 134,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-2AURU3I6.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -104,7 +132,49 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-5L7JGWQW.min.js:2",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-62UTMRQE.min.js:1",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-6QV6F3U7.min.js:1",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-7S46KBYD.min.js:1",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-7S46KBYD.min.js:2",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -118,11 +188,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-5M4RUS7V.min.js:10",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-AJSS332Z.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 10,
+        "line": 1,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -132,21 +202,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-5M4RUS7V.min.js:14",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 14,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-73TOIYIW.min.js:2",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-AJSS332Z.min.js:2",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -160,35 +216,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-73TOIYIW.min.js:38",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 38,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-AEIK2NFW.min.js:26",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 26,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-AQYLQP6O.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-ASTHXHRY.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -202,7 +230,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-H23GIKTK.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-ATM475SA.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -216,7 +244,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-HQLUUSRJ.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-BLLDBVFK.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -230,7 +258,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-NSVENB5K.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-L3WAZ53J.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -244,7 +272,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-QZ5SWKHC.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-PBFRYNKM.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -258,77 +286,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-QZ5SWKHC.min.js:58",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 58,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-QZ5SWKHC.min.js:169",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 169,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-QZ5SWKHC.min.js:178",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 178,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-QZ5SWKHC.min.js:387",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 387,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-STVM6CBI.min.js:5",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 5,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-UU5L4QKE.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-SM326G7D.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -342,7 +300,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-VIN5ASK2.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-TOXWQRXS.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -356,7 +314,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-W3OOPUWV.min.js:1",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/c-TSMTCW2K.min.js:1",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -370,21 +328,7 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/c-YRJ3BJQZ.min.js:1",
-      "location": "source",
-      "evidence": "",
-      "detail": {
-        "line": 1,
-        "language": "javascript"
-      },
-      "confidence": 0.9
-    },
-    {
-      "rule_id": "S006",
-      "title": "Dynamic shell command execution",
-      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
-      "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-lmbz4bol/package/dist/components/charts/physics/chainReactionRuntime.d.ts:36",
+      "target": "/tmp/mcpradar-enrich-we6qt6pw/package/dist/components/charts/physics/chainReactionRuntime.d.ts:36",
       "location": "source",
       "evidence": "",
       "detail": {
@@ -398,27 +342,27 @@
     "total_tools": 0
   },
   "name": "io.github.nteract/semiotic",
-  "target": "npx -y semiotic@3.12.0",
-  "version": "3.12.0",
-  "scanned_at": "2026-10-01T12:24:48.671408+00:00",
-  "last_attempted_at": "2026-10-01T12:24:48.671408+00:00",
+  "target": "npx -y semiotic@3.13.3",
+  "version": "3.13.3",
+  "scanned_at": "2026-11-01T12:32:08.372255+00:00",
+  "last_attempted_at": "2026-11-01T12:32:08.372255+00:00",
   "trending": true,
   "popularity": {
     "method": "registry-packages/npm-pypi-github",
-    "score": 7.4656,
-    "npm_downloads": 10780,
+    "score": 7.6548,
+    "npm_downloads": 16616,
     "pypi_downloads": null,
-    "github_stars": 2709
+    "github_stars": 2717
   },
   "live_scan": {
     "ok": false,
-    "error": "[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m│\u001b[0m \u001b[2m309 \u001b[0m \u001b[31m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m╰──────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[1;91mMcpError: \u001b[0mConnection closed \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m"
+    "error": "scanner returned no JSON result"
   },
   "enriched": true,
   "enriched_ref": "npm:semiotic",
   "package_scan": {
     "ok": true,
-    "note": "+27 findings from npm:semiotic"
+    "note": "+23 findings from npm:semiotic"
   },
   "status": "scanned",
   "scan_coverage": "package-only"

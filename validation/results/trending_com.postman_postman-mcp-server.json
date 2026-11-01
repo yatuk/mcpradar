@@ -33,6 +33,33 @@
     {
       "rule_id": "D001",
       "title": "Known-vulnerable dependency (OSV)",
+      "description": "zod@3.25.76 (npm) is affected by CVE-2023-54404: Zod can exhaust memory while validating oversized constrained collections; fixed in 4.6.6",
+      "severity": "high",
+      "target": "zod@3.25.76",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "zod",
+        "version": "3.25.76",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-mrhx-c7xc-m3w5",
+        "cve": "CVE-2023-54404",
+        "cvss": 7.5,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "fixed_version": "4.6.6",
+        "references": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2023-54404",
+          "https://github.com/colinhacks/zod/issues/1872",
+          "https://github.com/colinhacks/zod/pull/6475"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
       "description": "vitest@4.0.18 (npm) is affected by CVE-2026-47429: When Vitest UI server is listening, arbitrary file can be read and executed; fixed in 3.2.6",
       "severity": "critical",
       "target": "vitest@4.0.18",
@@ -63,11 +90,11 @@
       "title": "Dynamic outbound URL",
       "description": "Dynamic outbound URL detected in JavaScript/TypeScript source",
       "severity": "medium",
-      "target": "/tmp/mcpradar-enrich-wdk_v3nm/package/dist/src/telemetry/client.js:115",
+      "target": "/tmp/mcpradar-enrich-rap_za8a/package/dist/src/telemetry/client.js:123",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 115,
+        "line": 123,
         "language": "javascript"
       },
       "confidence": 0.7
@@ -77,11 +104,11 @@
       "title": "Dynamic outbound URL",
       "description": "Dynamic outbound URL detected in JavaScript/TypeScript source",
       "severity": "medium",
-      "target": "/tmp/mcpradar-enrich-wdk_v3nm/package/dist/src/tools/getCodeGenerationInstructions.js:337",
+      "target": "/tmp/mcpradar-enrich-rap_za8a/package/dist/src/tools/getCodeGenerationInstructions.js:338",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 337,
+        "line": 338,
         "language": "javascript"
       },
       "confidence": 0.7
@@ -91,11 +118,11 @@
       "title": "Dynamic outbound URL",
       "description": "Dynamic outbound URL detected in JavaScript/TypeScript source",
       "severity": "medium",
-      "target": "/tmp/mcpradar-enrich-wdk_v3nm/package/dist/src/tools/searchLearningCenter.js:42",
+      "target": "/tmp/mcpradar-enrich-rap_za8a/package/dist/src/tools/searchLearningCenter.js:43",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 42,
+        "line": 43,
         "language": "javascript"
       },
       "confidence": 0.7
@@ -105,17 +132,17 @@
     "total_tools": 0
   },
   "name": "com.postman/postman-mcp-server",
-  "target": "npx -y @postman/postman-mcp-server@2.13.0",
-  "version": "2.13.0",
-  "scanned_at": "2026-10-01T12:25:11.457209+00:00",
-  "last_attempted_at": "2026-10-01T12:25:11.457209+00:00",
+  "target": "npx -y @postman/postman-mcp-server@2.15.0",
+  "version": "2.15.0",
+  "scanned_at": "2026-11-01T12:32:27.802094+00:00",
+  "last_attempted_at": "2026-11-01T12:32:27.802094+00:00",
   "trending": true,
   "popularity": {
     "method": "registry-packages/npm-pypi-github",
-    "score": 6.39,
-    "npm_downloads": 7743,
+    "score": 6.6067,
+    "npm_downloads": 12400,
     "pypi_downloads": null,
-    "github_stars": 316
+    "github_stars": 325
   },
   "live_scan": {
     "ok": false,
@@ -125,7 +152,7 @@
   "enriched_ref": "npm:@postman/postman-mcp-server",
   "package_scan": {
     "ok": true,
-    "note": "+5 findings from npm:@postman/postman-mcp-server"
+    "note": "+6 findings from npm:@postman/postman-mcp-server"
   },
   "status": "scanned",
   "scan_coverage": "package-only"

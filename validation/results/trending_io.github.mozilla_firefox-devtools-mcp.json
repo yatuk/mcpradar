@@ -5,6 +5,34 @@
     {
       "rule_id": "D001",
       "title": "Known-vulnerable dependency (OSV)",
+      "description": "@modelcontextprotocol/sdk@1.29.0 (npm) is affected by CVE-2026-111767: MCP TypeScript SDK: Experimental tasks were not tied to the session that created them; fixed in 1.32.0",
+      "severity": "high",
+      "target": "@modelcontextprotocol/sdk@1.29.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "@modelcontextprotocol/sdk",
+        "version": "1.29.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-22jm-h49p-29qw",
+        "cve": "CVE-2026-111767",
+        "cvss": 8.6,
+        "cwe_ids": [
+          "CWE-639",
+          "CWE-862"
+        ],
+        "fixed_version": "1.32.0",
+        "references": [
+          "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-22jm-h49p-29qw",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2925",
+          "https://github.com/modelcontextprotocol/typescript-sdk/commit/727075b5bbeb77fbea22041b36b72a73042160fa"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
       "description": "vitest@4.1.8 (npm) is affected by CVE-2026-84373: Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock; fixed in 5.0.0-rc.2",
       "severity": "medium",
       "target": "vitest@4.1.8",
@@ -34,11 +62,11 @@
       "title": "Dynamic JavaScript execution",
       "description": "Dynamic JavaScript execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:16312",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:16329",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 16312,
+        "line": 16329,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -48,11 +76,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:16163",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:16180",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 16163,
+        "line": 16180,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -62,11 +90,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:20025",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:20042",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 20025,
+        "line": 20042,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -76,11 +104,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:20045",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:20062",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 20045,
+        "line": 20062,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -90,11 +118,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:20076",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:20093",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 20076,
+        "line": 20093,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -104,11 +132,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:20077",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:20094",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 20077,
+        "line": 20094,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -118,11 +146,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:22036",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:22053",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 22036,
+        "line": 22053,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -132,11 +160,11 @@
       "title": "Dynamic shell command execution",
       "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
       "severity": "critical",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:29540",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:30027",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 29540,
+        "line": 30027,
         "language": "javascript"
       },
       "confidence": 0.9
@@ -146,11 +174,11 @@
       "title": "Raw fetched content returned to the agent",
       "description": "Raw fetched content returned to the agent detected in JavaScript/TypeScript source",
       "severity": "medium",
-      "target": "/tmp/mcpradar-enrich-9i3ejujj/package/dist/index.js:28366",
+      "target": "/tmp/mcpradar-enrich-3p_shu2g/package/dist/index.js:28810",
       "location": "source",
       "evidence": "",
       "detail": {
-        "line": 28366,
+        "line": 28810,
         "language": "javascript"
       },
       "confidence": 0.5
@@ -160,17 +188,17 @@
     "total_tools": 0
   },
   "name": "io.github.mozilla/firefox-devtools-mcp",
-  "target": "npx -y @mozilla/firefox-devtools-mcp@0.10.4",
-  "version": "0.10.4",
-  "scanned_at": "2026-10-01T12:25:28.147930+00:00",
-  "last_attempted_at": "2026-10-01T12:25:28.147930+00:00",
+  "target": "npx -y @mozilla/firefox-devtools-mcp@0.10.7",
+  "version": "0.10.7",
+  "scanned_at": "2026-11-01T12:32:38.279464+00:00",
+  "last_attempted_at": "2026-11-01T12:32:38.279464+00:00",
   "trending": true,
   "popularity": {
     "method": "registry-packages/npm-pypi-github",
-    "score": 6.2112,
-    "npm_downloads": 3581,
+    "score": 6.5829,
+    "npm_downloads": 7153,
     "pypi_downloads": null,
-    "github_stars": 453
+    "github_stars": 534
   },
   "live_scan": {
     "ok": false,
@@ -180,7 +208,7 @@
   "enriched_ref": "npm:@mozilla/firefox-devtools-mcp",
   "package_scan": {
     "ok": true,
-    "note": "+10 findings from npm:@mozilla/firefox-devtools-mcp"
+    "note": "+11 findings from npm:@mozilla/firefox-devtools-mcp"
   },
   "status": "scanned",
   "scan_coverage": "package-only"
