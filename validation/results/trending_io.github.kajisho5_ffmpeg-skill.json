@@ -1,0 +1,202 @@
+{
+  "transport": "stdio",
+  "tools": [],
+  "findings": [
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-5n0puejl/package/bin/install.js:103",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 103,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-5n0puejl/package/bin/install.js:214",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 214,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-5n0puejl/package/bin/install.js:233",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 233,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-5n0puejl/package/bin/install.js:238",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 238,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-5n0puejl/package/bin/install.js:325",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 325,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-5n0puejl/package/bin/install.js:352",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 352,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source: bidirectional / invisible unicode in code",
+      "description": "Source line contains invisible unicode (U+200B); code may not read as it executes (CVE-2021-42574)",
+      "severity": "medium",
+      "target": "_ass_overlay.py:215",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 215,
+        "chars": "U+200B"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source: bidirectional / invisible unicode in code",
+      "description": "Source line contains invisible unicode (U+200B); code may not read as it executes (CVE-2021-42574)",
+      "severity": "medium",
+      "target": "_ass_overlay.py:216",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 216,
+        "chars": "U+200B"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source: bidirectional / invisible unicode in code",
+      "description": "Source line contains invisible unicode (U+200D); code may not read as it executes (CVE-2021-42574)",
+      "severity": "medium",
+      "target": "emoji.py:32",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 32,
+        "chars": "U+200D"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source: bidirectional / invisible unicode in code",
+      "description": "Source line contains invisible unicode (U+200D); code may not read as it executes (CVE-2021-42574)",
+      "severity": "medium",
+      "target": "emoji.py:137",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 137,
+        "chars": "U+200D"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source: bidirectional / invisible unicode in code",
+      "description": "Source line contains invisible unicode (U+200D); code may not read as it executes (CVE-2021-42574)",
+      "severity": "medium",
+      "target": "emoji.py:142",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 142,
+        "chars": "U+200D"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source: bidirectional / invisible unicode in code",
+      "description": "Source line contains invisible unicode (U+200D); code may not read as it executes (CVE-2021-42574)",
+      "severity": "medium",
+      "target": "emoji.py:178",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 178,
+        "chars": "U+200D"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "summary": {
+    "total_tools": 0
+  },
+  "name": "io.github.kajisho5/ffmpeg-skill",
+  "target": "npx -y ffmpeg-skill@4.39.0",
+  "version": "4.39.0",
+  "scanned_at": "2026-12-02T00:57:56.956369+00:00",
+  "last_attempted_at": "2026-12-02T00:57:56.956369+00:00",
+  "trending": true,
+  "popularity": {
+    "method": "registry-packages/npm-pypi-github",
+    "score": 8.5363,
+    "npm_downloads": 25687,
+    "pypi_downloads": null,
+    "github_stars": 13383
+  },
+  "live_scan": {
+    "ok": false,
+    "error": "[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m│\u001b[0m \u001b[2m309 \u001b[0m \u001b[31m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m╰──────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[1;91mMcpError: \u001b[0mConnection closed \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m"
+  },
+  "enriched": true,
+  "enriched_ref": "npm:ffmpeg-skill",
+  "package_scan": {
+    "ok": true,
+    "note": "+12 findings from npm:ffmpeg-skill"
+  },
+  "status": "scanned",
+  "scan_coverage": "package-only"
+}

@@ -1,0 +1,882 @@
+{
+  "transport": "stdio",
+  "tools": [],
+  "findings": [
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "@modelcontextprotocol/node@2.0.0 (npm) is affected by GHSA-f897-62hf-6gxq: MCP TypeScript SDK: HTTP server transports and handlers did not limit request body size or JSON-RPC batch length; fixed in 2.0.1",
+      "severity": "high",
+      "target": "@modelcontextprotocol/node@2.0.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "@modelcontextprotocol/node",
+        "version": "2.0.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-f897-62hf-6gxq",
+        "cve": "GHSA-f897-62hf-6gxq",
+        "cvss": 7.5,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "fixed_version": "2.0.1",
+        "references": [
+          "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-f897-62hf-6gxq",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2698",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2717"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "@modelcontextprotocol/server@2.0.0 (npm) is affected by CVE-2026-111768: MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation; fixed in 2.3.0",
+      "severity": "high",
+      "target": "@modelcontextprotocol/server@2.0.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "@modelcontextprotocol/server",
+        "version": "2.0.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-46jr-4wx8-v453",
+        "cve": "CVE-2026-111768",
+        "cvss": 7.5,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "fixed_version": "2.3.0",
+        "references": [
+          "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-46jr-4wx8-v453",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2926",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2927"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "express@4.18.2 (npm) is affected by CVE-2024-43796: express vulnerable to XSS via response.redirect(); fixed in 5.0.0",
+      "severity": "low",
+      "target": "express@4.18.2",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "express",
+        "version": "4.18.2",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-qw6h-vgh9-j6wx",
+        "cve": "CVE-2024-43796",
+        "cvss": 2.0,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "fixed_version": "5.0.0",
+        "references": [
+          "https://github.com/expressjs/express/security/advisories/GHSA-qw6h-vgh9-j6wx",
+          "https://nvd.nist.gov/vuln/detail/CVE-2024-43796",
+          "https://github.com/expressjs/express/commit/54271f69b511fea198471e6ff3400ab805d6b553"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "zod@4.2.0 (npm) is affected by CVE-2023-54404: Zod can exhaust memory while validating oversized constrained collections; fixed in 4.6.6",
+      "severity": "high",
+      "target": "zod@4.2.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "zod",
+        "version": "4.2.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-mrhx-c7xc-m3w5",
+        "cve": "CVE-2023-54404",
+        "cvss": 7.5,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "fixed_version": "4.6.6",
+        "references": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2023-54404",
+          "https://github.com/colinhacks/zod/issues/1872",
+          "https://github.com/colinhacks/zod/pull/6475"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "@modelcontextprotocol/client@2.0.0 (npm) is affected by CVE-2026-111769: MCP TypeScript client SDK: HTTP client transports and OAuth requests followed cross-origin redirects and re-sent custom headers and request bodies; fixed in 2.3.0",
+      "severity": "medium",
+      "target": "@modelcontextprotocol/client@2.0.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "@modelcontextprotocol/client",
+        "version": "2.0.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-6prh-2h8m-c8cw",
+        "cve": "CVE-2026-111769",
+        "cvss": 6.5,
+        "cwe_ids": [
+          "CWE-200"
+        ],
+        "fixed_version": "2.3.0",
+        "references": [
+          "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-6prh-2h8m-c8cw",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2901",
+          "https://github.com/modelcontextprotocol/typescript-sdk/pull/2902"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "vitest@4.0.6 (npm) is affected by CVE-2026-47429: When Vitest UI server is listening, arbitrary file can be read and executed; fixed in 3.2.6",
+      "severity": "critical",
+      "target": "vitest@4.0.6",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "vitest",
+        "version": "4.0.6",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-5xrq-8626-4rwp",
+        "cve": "CVE-2026-47429",
+        "cvss": 9.8,
+        "cwe_ids": [
+          "CWE-22",
+          "CWE-862"
+        ],
+        "fixed_version": "3.2.6",
+        "references": [
+          "https://github.com/vitest-dev/vitest/security/advisories/GHSA-5xrq-8626-4rwp",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-47429",
+          "https://github.com/vitest-dev/vitest/pull/10445"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "mariadb@3.4.0 (npm) is affected by CVE-2026-55854: MariaDB has Cleartext Transmission of Sensitive Information and Insufficiently Protected Credentials; fixed in 3.5.3",
+      "severity": "medium",
+      "target": "mariadb@3.4.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "mariadb",
+        "version": "3.4.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-42r5-vhpq-m858",
+        "cve": "CVE-2026-55854",
+        "cvss": 5.9,
+        "cwe_ids": [
+          "CWE-319",
+          "CWE-522"
+        ],
+        "fixed_version": "3.5.3",
+        "references": [
+          "https://github.com/mariadb-corporation/mariadb-connector-nodejs/security/advisories/GHSA-42r5-vhpq-m858",
+          "https://github.com/mariadb-corporation/mariadb-connector-nodejs/commit/29733403cfe6519cdfe9c36c93765a468fbe285d",
+          "https://github.com/mariadb-corporation/mariadb-connector-nodejs/commit/53b304264df84496d331dba2765c3634602f342e"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "D001",
+      "title": "Known-vulnerable dependency (OSV)",
+      "description": "mysql2@3.13.0 (npm) is affected by GHSA-3f6p-5ww8-9rcr: MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials; fixed in 3.22.0",
+      "severity": "high",
+      "target": "mysql2@3.13.0",
+      "location": "package.json",
+      "evidence": "",
+      "detail": {
+        "package": "mysql2",
+        "version": "3.13.0",
+        "ecosystem": "npm",
+        "osv_id": "GHSA-3f6p-5ww8-9rcr",
+        "cve": "GHSA-3f6p-5ww8-9rcr",
+        "cvss": 7.5,
+        "cwe_ids": [
+          "CWE-522"
+        ],
+        "fixed_version": "3.22.0",
+        "references": [
+          "https://github.com/sidorares/node-mysql2/security/advisories/GHSA-3f6p-5ww8-9rcr",
+          "https://github.com/sidorares/node-mysql2/issues/1617",
+          "https://github.com/sidorares/node-mysql2/pull/4236"
+        ]
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-5ACPKE4X.js:39",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 39,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-5ACPKE4X.js:88",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 88,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-5ACPKE4X.js:170",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 170,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-5ACPKE4X.js:181",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 181,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-5ACPKE4X.js:188",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 188,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-5ACPKE4X.js:240",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 240,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-7546W2OD.js:165",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 165,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-7546W2OD.js:178",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 178,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-HJNFFBF4.js:102",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 102,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-HJNFFBF4.js:548",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 548,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:117",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 117,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:137",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 137,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:157",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 157,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:191",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 191,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:219",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 219,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:246",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 246,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:265",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 265,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:305",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 305,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:316",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 316,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-JMHM2U5L.js:567",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 567,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S009",
+      "title": "Server binds to all interfaces",
+      "description": "Server binds to all interfaces detected in JavaScript/TypeScript source",
+      "severity": "medium",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/chunk-RWDX2K4G.js:870",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 870,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/clickhouse-TWWIW6DU.js:99",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 99,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/clickhouse-TWWIW6DU.js:568",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 568,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/demo-loader-D4W4QJQ6.js:32",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 32,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/oracle-NE6J3VUT.js:761",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 761,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/oracle-NE6J3VUT.js:695",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 695,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/oracle-NE6J3VUT.js:702",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 702,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/oracle-NE6J3VUT.js:713",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 713,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "SQL query built from template interpolation",
+      "description": "SQL query built from template interpolation detected in JavaScript/TypeScript source",
+      "severity": "high",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/postgres-LAC6WHYM.js:570",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 570,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S008",
+      "title": "Trojan Source Unicode control character",
+      "description": "Trojan Source Unicode control character detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:212",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 212,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S002",
+      "title": "Dynamic outbound URL",
+      "description": "Dynamic outbound URL detected in JavaScript/TypeScript source",
+      "severity": "medium",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:1",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1,
+        "language": "javascript"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Dynamic outbound URL",
+      "description": "Dynamic outbound URL detected in JavaScript/TypeScript source",
+      "severity": "medium",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:51",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 51,
+        "language": "javascript"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Dynamic outbound URL",
+      "description": "Dynamic outbound URL detected in JavaScript/TypeScript source",
+      "severity": "medium",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:201",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 201,
+        "language": "javascript"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:171",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 171,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:206",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 206,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:208",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 208,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:209",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 209,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:211",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 211,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:212",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 212,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/public/assets/index-5zDrOugU.js:213",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 213,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/sqlite-DYXETTTF.js:200",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 200,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/sqlserver-I6CIIT7D.js:182",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 182,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/sqlserver-I6CIIT7D.js:205",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 205,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/sqlserver-I6CIIT7D.js:210",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 210,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-6nz0hgqy/package/dist/sqlserver-I6CIIT7D.js:214",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 214,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    }
+  ],
+  "summary": {
+    "total_tools": 0
+  },
+  "name": "io.github.bytebase/dbhub",
+  "target": "npx -y @bytebase/dbhub@2.1.0",
+  "version": "2.1.0",
+  "scanned_at": "2026-12-02T00:57:24.322544+00:00",
+  "last_attempted_at": "2026-12-02T00:57:24.322544+00:00",
+  "trending": true,
+  "popularity": {
+    "method": "registry-packages/npm-pypi-github",
+    "score": 8.6579,
+    "npm_downloads": 112794,
+    "pypi_downloads": null,
+    "github_stars": 4032
+  },
+  "live_scan": {
+    "ok": false,
+    "error": "[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m│\u001b[0m \u001b[2m309 \u001b[0m \u001b[31m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m╰──────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[1;91mMcpError: \u001b[0mConnection closed \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m"
+  },
+  "enriched": true,
+  "enriched_ref": "npm:@bytebase/dbhub",
+  "package_scan": {
+    "ok": true,
+    "note": "+53 findings from npm:@bytebase/dbhub"
+  },
+  "status": "scanned",
+  "scan_coverage": "package-only"
+}

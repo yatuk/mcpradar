@@ -1,0 +1,594 @@
+{
+  "transport": "stdio",
+  "tools": [],
+  "findings": [
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-xhy1ub3k/package/bin/tokensafe-acp.js:21",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 21,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-xhy1ub3k/package/bin/tokensafe.js:82",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 82,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-xhy1ub3k/package/bin/tokensafe.js:110",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 110,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-xhy1ub3k/package/bin/tokensafe.js:118",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 118,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-xhy1ub3k/package/bin/tokensafe.js:151",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 151,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S006",
+      "title": "Dynamic shell command execution",
+      "description": "Dynamic shell command execution detected in JavaScript/TypeScript source",
+      "severity": "critical",
+      "target": "/tmp/mcpradar-enrich-xhy1ub3k/package/bin/tokensafe.js:491",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 491,
+        "language": "javascript"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "providers.py:175",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 175,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "auto_inject.py:2145",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 2145,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "driver.py:170",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 170,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S006",
+      "title": "subprocess with shell=True",
+      "description": "subprocess.run(..., shell=True) is vulnerable to command injection",
+      "severity": "high",
+      "target": "benchmark_real.py:730",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 730,
+        "sink": "subprocess.run"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "cli.py:1959",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1959,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "cli.py:2008",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 2008,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "cli.py:2103",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 2103,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S006",
+      "title": "subprocess with shell=True",
+      "description": "subprocess.run(..., shell=True) is vulnerable to command injection",
+      "severity": "high",
+      "target": "cli.py:2327",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 2327,
+        "sink": "subprocess.run"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "distiller.py:428",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 428,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "distiller.py:466",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 466,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "distiller.py:191",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 191,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "distiller.py:193",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 193,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "distiller.py:196",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 196,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "installer.py:1327",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1327,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "license_manager.py:235",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 235,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "license_manager.py:692",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 692,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "live_relay.py:162",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 162,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:1303",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1303,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:341",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 341,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:1324",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1324,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:1407",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1407,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:544",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 544,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:1364",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1364,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S005",
+      "title": "Possible SQL injection",
+      "description": "execute(...) builds its query with string formatting; use parameters",
+      "severity": "high",
+      "target": "metrics.py:408",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 408,
+        "sink": "execute"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "socket.create_connection(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "oumv_gateway.py:232",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 232,
+        "sink": "socket.create_connection"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "proxy.py:1669",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 1669,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "team_cache.py:152",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 152,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "team_cache.py:329",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 329,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "team_cache.py:356",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 356,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "team_cache.py:284",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 284,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "telemetry_sync.py:541",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 541,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "urllib.request.urlopen(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "version_checker.py:215",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 215,
+        "sink": "urllib.request.urlopen"
+      },
+      "confidence": 0.7
+    },
+    {
+      "rule_id": "S001",
+      "title": "Cloud-metadata SSRF target in source",
+      "description": "Cloud metadata endpoint '169.254.169.254' referenced in source",
+      "severity": "critical",
+      "target": "web_reader.py:277",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 277,
+        "matched": "169.254.169.254"
+      },
+      "confidence": 0.9
+    },
+    {
+      "rule_id": "S002",
+      "title": "Outbound request to a non-constant URL (SSRF risk)",
+      "description": "socket.create_connection(...) called with a dynamic URL; validate against an allowlist",
+      "severity": "medium",
+      "target": "web_reader.py:219",
+      "location": "source",
+      "evidence": "",
+      "detail": {
+        "line": 219,
+        "sink": "socket.create_connection"
+      },
+      "confidence": 0.7
+    }
+  ],
+  "summary": {
+    "total_tools": 0
+  },
+  "name": "dev.tokensafe/tokensafe",
+  "target": "npx -y tokensafe@5.0.8",
+  "version": "5.0.8",
+  "scanned_at": "2026-12-02T00:56:59.113464+00:00",
+  "last_attempted_at": "2026-12-02T00:56:59.113464+00:00",
+  "trending": true,
+  "popularity": {
+    "method": "registry-packages/npm-pypi-github",
+    "score": 9.6672,
+    "npm_downloads": 13478,
+    "pypi_downloads": 7182,
+    "github_stars": 47
+  },
+  "live_scan": {
+    "ok": false,
+    "error": "[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m│\u001b[0m \u001b[2m309 \u001b[0m \u001b[31m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[31m╰──────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[1;91mMcpError: \u001b[0mConnection closed \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────╯\u001b[0m \u001b[35m│\u001b[0m \u001b[35m╰──────────────────────────────────────────────────────────────────────────────╯\u001b[0m"
+  },
+  "enriched": true,
+  "enriched_ref": "npm:tokensafe",
+  "package_scan": {
+    "ok": true,
+    "note": "+40 findings from npm:tokensafe"
+  },
+  "status": "scanned",
+  "scan_coverage": "package-only"
+}
